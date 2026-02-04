@@ -22,4 +22,4 @@ im currently working on frontend and backend<br>simply fullstack developer<br>cu
 ---
 [![](https://visitcount.itsvg.in/api?id=kennedy-blip&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->.
